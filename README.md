@@ -60,4 +60,4 @@ The repositories will contain independent, reproducible implementations and sani
 
 **GitHub:** [github.com/ram-codehub](https://github.com/ram-codehub)
 
-**LinkedIn:** Add your LinkedIn profile here
+**LinkedIn:** linkdin.com/in/ramkumar
