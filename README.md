@@ -2,9 +2,7 @@
 
 ### Infrastructure & DevOps | Cloud | Kubernetes | Security
 
-Infrastructure and DevOps professional with experience across **cloud infrastructure, platform engineering, automation, Kubernetes, networking, security, and observability**.
-
-I work with modern infrastructure and DevOps technologies to build, manage, automate, monitor, and troubleshoot reliable IT environments.
+Infrastructure and DevOps professional with experience across cloud infrastructure, platform engineering, automation, Kubernetes, networking, security, and observability. I focus on building, managing, automating, and troubleshooting reliable infrastructure and production environments.
 
 ---
 
@@ -20,7 +18,7 @@ I work with modern infrastructure and DevOps technologies to build, manage, auto
 
 ### ☸️ Kubernetes & Platform Engineering
 
-Kubernetes / EKS · Containerized Workloads · Helm · GitOps · Ingress · Platform Operations · Troubleshooting
+Kubernetes · EKS · GKE · Containerized Workloads · Helm · GitOps · Ingress · Platform Operations · Troubleshooting
 
 ### 📊 Observability
 
